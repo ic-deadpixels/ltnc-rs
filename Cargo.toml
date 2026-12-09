@@ -1,0 +1,13 @@
+[package]
+name = "ltnc-rs"
+version = "0.2.0"
+edition = "2024"
+
+[dependencies]
+dirs = "7.0.0"
+jiff = "1.0.0"
+serde = { version = "1.0.229", features = ["derive"] }
+toml = "1.2.1"
+crossterm = { version = "0.29", features = ["event-stream"] }
+futures = "0.3"
+tokio = { version = "1", features = ["full"] }

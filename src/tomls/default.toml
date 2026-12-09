@@ -1,0 +1,58 @@
+# THIS IS AN EXAMPLE REFERENCE FILE
+# MODIFICATIONS WILL BE OVERWRITTEN
+# -> Copy into `config.toml` in the same directory and edit that instead
+# 
+# Config file for ltnc-rs
+# (LTNC = Long Time No C)
+
+# Which bars are displayed
+# Possible bar choices: SecondsInMinute, MinutesInHour, HoursInDay, DaysInWeek, DaysInMonth, MonthsInYear
+bars = [
+    "SecondsInMinute",
+    "MinutesInHour",
+    "HoursInDay",
+    "DaysInWeek",
+    "DaysInMonth",
+    "MonthsInYear"
+]
+
+# The space from the terminal walls a "scale" bar will leave, if it is able
+# Use an integer for a fixed margin                                                             - 0,    4,     15
+# Use a float for a margin proportional to the terminal size                                    - 0.01, 0.1,   0.25
+# Percentages ending with % represented as Strings are also allowed for the proportional margin - "1%", "10%", "25%"
+scale_margin = 0.15
+
+# "Local", "UTC", "America/New_York", "Europe/London"
+timezone = "Local"
+
+# Whether the labels to the left of the bar are displayed
+show_labels = true
+
+# Whether the values to the left of the bar are displayed
+show_values = true
+
+# Whether the "named" times are shown after the bars -> "Monday October"
+show_chrononyms = true
+
+# Sizing behaviour of the bar. Either "Interval" or "Scale".
+# Interval sets the bar length to the number of divisions. E.g., 60 seconds in a minute -> bar is 60 characters long
+# Scale will scale the bar to fit the available space
+# Note that interval bars that are too long will be displayed as scale
+sizing_mode = "Scale"
+
+# Bar display configuration
+bar_filled_symbol = "█"
+bar_filled_colour = "#FFFFFF"
+bar_empty_symbol = "░"
+bar_empty_colour = "#777777"
+text_colour = "#A0A0A0"
+# Example bar symbol choices
+# ████████░░░░░░░░
+# ████████━━━━━━━━
+# ████████········
+# ■■■■■■■■▪▪▪▪▪▪▪▪
+# ••••••••⚬⚬⚬⚬⚬⚬⚬⚬
+# ********
+
+# Whether to display the keybinds after the bars
+show_keybinds = true

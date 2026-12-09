@@ -1,0 +1,20 @@
+bars = [
+    "SecondsInMinute",
+    "MinutesInHour",
+    "HoursInDay",
+    "DaysInWeek",
+    "DaysInMonth",
+    "MonthsInYear"
+]
+scale_margin = 0.15
+timezone = "Local"
+show_labels = true
+show_values = true
+show_chrononyms = true
+sizing_mode = "Scale"
+bar_filled_symbol = "█"
+bar_filled_colour = "#FFFFFF"
+bar_empty_symbol = "░"
+bar_empty_colour = "#777777"
+text_colour = "#A0A0A0"
+show_keybinds = true
